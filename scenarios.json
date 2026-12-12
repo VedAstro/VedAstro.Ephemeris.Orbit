@@ -1,0 +1,55 @@
+{
+  "method": "EphemerisOrbit",
+  "scenarios": {
+    "draw-the-orbit": {
+      "question": "What numbers do I need to draw a simple Mars orbit diagram?",
+      "read": "Read elements for the size, shape, and tilt of the orbit.",
+      "show": [
+        "object",
+        "center",
+        "elements"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Mars",
+        "operation": "Elements",
+        "center": "Auto",
+        "method": "Mean"
+      }
+    },
+    "compare-earth": {
+      "question": "How do Earth's orbital elements compare with those of Mars?",
+      "read": "Compare the semimajor axis, eccentricity, and inclination in elements.",
+      "show": [
+        "object",
+        "center",
+        "elements"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Earth",
+        "operation": "Elements",
+        "center": "Auto",
+        "method": "Mean"
+      }
+    },
+    "distance-range": {
+      "question": "What is the modeled distance range for Mars?",
+      "read": "Read the minimum, maximum, and current distance in AU.",
+      "show": [
+        "object",
+        "operation",
+        "minimumDistanceAu",
+        "maximumDistanceAu",
+        "currentDistanceAu"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Mars",
+        "operation": "Distances",
+        "center": "Auto",
+        "method": "Mean"
+      }
+    }
+  }
+}
