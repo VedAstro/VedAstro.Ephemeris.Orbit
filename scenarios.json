@@ -50,6 +50,38 @@
         "center": "Auto",
         "method": "Mean"
       }
+    },
+    "venus-orbit": {
+      "question": "How round is Venus's orbit compared with Mars's?",
+      "read": "A smaller eccentricity means an orbit closer to a circle.",
+      "show": [
+        "object",
+        "center",
+        "elements"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Venus",
+        "operation": "Elements",
+        "center": "Auto",
+        "method": "Mean"
+      }
+    },
+    "mercury-orbit": {
+      "question": "How does Mercury's orbital size and shape compare with Venus's?",
+      "read": "Compare semiMajorAxisAu and eccentricity in the elements block.",
+      "show": [
+        "object",
+        "center",
+        "elements"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Mercury",
+        "operation": "Elements",
+        "center": "Auto",
+        "method": "Mean"
+      }
     }
   }
 }
