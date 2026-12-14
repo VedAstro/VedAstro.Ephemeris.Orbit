@@ -6,6 +6,16 @@ Draw orbits from semi-major axis and eccentricity. Compare planets and read dist
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Keplerian-Orbital-Elements-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## What do the elements of an orbit describe?
+
+The semimajor axis sets an orbit’s size, eccentricity describes its shape, and inclination describes its tilt relative to a reference plane. A node is a crossing of that plane. An apsis marks a nearest or farthest point relative to the orbital center. [Swiss Ephemeris orbital elements, nodes and apsides](https://www.astro.com/swisseph/swephprg.htm#apsides-and-nodes-kepler-elements-and-orbital-periods).
+
+### Illustrating a planetary orbit
+
+Use Elements to label the shape and tilt in an orbital diagram. Choose NodesAndApsides to locate the characteristic points. Record the epoch, center and choice of mean or osculating elements with the figure. Osculating elements describe the instantaneous orbit, so their values can change between epochs.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
